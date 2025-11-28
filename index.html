@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word Realms</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-root">
+    <div class="top-bar">
+      <div class="game-title">WORD REALMS</div>
+      <div class="level-label">Bölüm <span id="level-number">1</span></div>
+    </div>
+
+    <div class="game-main">
+      <div class="board-area">
+        <div id="board" class="board"></div>
+      </div>
+
+      <div id="current-word" class="current-word"></div>
+
+      <div class="wheel-area">
+        <div id="letter-wheel" class="letter-wheel">
+          <button id="shuffle-button" class="shuffle-button">⟳</button>
+        </div>
+      </div>
+
+      <div class="found-words-box">
+        <div class="found-title">Bulunan Kelimeler</div>
+        <div id="found-words" class="found-words"></div>
+      </div>
+    </div>
+
+    <!-- Seviye tamam overlay -->
+    <div id="level-complete" class="level-complete hidden">
+      <div class="level-complete-inner">
+        <div id="level-complete-text" class="level-complete-text">Harikasın!</div>
+        <div class="level-complete-sub">Sonraki bölüme geçiliyor...</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
